@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @nturneroran <Nicholas Turner>
-- 👀 I’m interested in machine learning, research, and audio technology.
+- 👀 I’m interested in machine learning and audio technology.
 - 🌱 I’m currently studying Data Science at Western Washington University
 - 📫 How to reach me: school email <turnern5@wwu.edu>
 - 😄 Pronouns: He/Him/His
