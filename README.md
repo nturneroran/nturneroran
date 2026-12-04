@@ -1,8 +1,6 @@
 - 👋 Hi, I’m @nturneroran <Nicholas Turner>
 - 👀 I’m interested in machine learning and audio technology.
-- 🌱 I’m currently studying Data Science at Western Washington University
-- 📫 How to reach me: school email <turnern5@wwu.edu>
-- 💼 internship email <nic@spooler.fm>
+- 📫 How to reach me: personal email <nicholasoranturner@gmail.com>
 - 😄 Pronouns: He/Him/His
 
 <!---
